@@ -1,0 +1,238 @@
+body{
+    background-color: #fffbea
+}
+:root{
+    --main-color:#ff530e;
+}
+/* navbar section */
+nav{
+    z-index: 1000;
+}
+nav ul li:hover{
+    cursor: pointer;
+    color: #ff530e !important;
+}
+h1{
+    font-size: 25px;
+    font-weight: 700;
+}
+nav .icons{
+    background-color: var(--main-color);
+width: 60px;
+}
+nav .icons .fa-utensils{
+    font-size: 20px;
+}
+.nav-item img{
+    width: 50px;
+    border:3px solid #d6a56d;
+}
+/* main section */
+main{
+    padding-top: 90px;
+}
+button{
+    background: linear-gradient(to right,
+    #ff6400 25%,
+    #fc3433);
+   font-weight: 600;
+   transition: all 0.2s ease-in-out;
+   transform-style: preserve-3d;
+}
+.btn_main{
+    perspective: 1000px;
+}
+button:hover{
+transform: translateZ(20px);
+    background: linear-gradient(to right,
+    #fc3433);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+main .card{
+    height: 90vh;
+}
+main #imgURL{
+    height: 90vh;
+}
+.spans2{
+    bottom: 30px;
+    width: 80%;
+    right: 46px;
+}
+.fa-clock{
+   color:#ff6900;
+}
+.fa-fire-burner{
+    color: #fb2c36;
+}
+.fa-users{
+    color: #2b7fff;
+}
+.fa-clock,
+.fa-fire-burner,
+.fa-users{
+    font-size: 18px;
+}
+.sp1{
+    font-weight: 700;
+}
+h2{
+    font-size: 35px;
+    font-weight: 700;
+}
+.howhard{
+    background-color: #dbfce7;
+    color: #008236;
+    font-size: 14px;
+}
+.fromwhere{
+    background-color: #dbeafe;
+    color: #1447ea;
+    font-size: 14px;
+}
+.btn_main{
+   bottom: -50px;
+   z-index: 10;
+}
+#ingredients{
+    background-color: #fff9eb;
+}
+#cheftips li{
+    background-color: #fffbeb;
+    border-left: 5px solid #ffb900;
+}
+.fa-circle-check{
+    color: #e17100;
+}
+.ol1,
+.ol2{
+    counter-reset: my-counter;
+}
+.ol1 li,
+.ol2 li{
+    counter-increment: my-counter;
+    position: relative;
+}
+.ol1 li::before{
+    content: counter(my-counter)"";
+    position: absolute;
+    left: -25px;
+    color: #fff;
+    background-color: var(--main-color);
+    border-radius: 50%;
+    padding-inline: 7px;
+    padding-block: 5px;
+    font-size: 10px;
+}
+.ol2 li::before{
+    content: counter(my-counter)"";
+    position: absolute;
+    left: -25px;
+    color: #fff;
+    background-color: var(--main-color);
+    border-radius: 10px;
+    padding-inline: 15px;
+    padding-block: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    left: -45px;
+}
+.ol1 ,
+.ol2,
+.cheif ul{
+  max-height: 310px;          
+  overflow-y: scroll;        
+  scrollbar-width: thin;       
+  scrollbar-color: #ffe2b3 transparent; 
+}
+.cheif ul,
+.ol2{
+    max-height: 290px;
+}
+.ol1::-webkit-scrollbar,
+.ol2::-webkit-scrollbar,
+.cheif ul::-webkit-scrollbar {
+  width: 3px; 
+}
+
+.ol1::-webkit-scrollbar-thumb,
+.ol2::-webkit-scrollbar-thumb {
+  background-color: #f1c384  transparent;
+  border-radius: 3px;     
+}
+
+.ol1::-webkit-scrollbar-track,
+.ol2::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+main .fa-bookmark,
+.fa-share-nodes{
+    background-color: #ffedd4;
+    color: var(--main-color);
+    padding-inline: 20px;
+    padding-block: 15px;
+}
+main .fa-bookmark:hover,
+.fa-share-nodes:hover{
+    background-color: #ffd497;
+}
+.cal,
+.protein,
+.fiber,
+.sodium,
+.carb,
+.fat{
+    background-color: #f9fafb;
+    border: 4px solid rgba(255, 255, 255, 0.4);
+}
+.fa-fire{
+    background-color: #ffedd4;
+    color: #f54900;
+}
+.fa-dumbbell{
+    background-color: #dbeafe;
+    color: #155dfc;
+}
+.fa-wheat-alt{
+    background-color: #fef9c2;
+    color: #d08700;
+}
+.fa-tint{
+    background-color: #ffe2e2;
+    color: #e7000b;
+}
+.fa-leaf{
+    background-color: #dbfce7;
+    color: #00a63e;
+}
+.fa-cube{
+    background-color: #fce7f3;
+    color: #e60076;
+}
+.fa-fire,
+.fa-dumbbell,
+.fa-wheat-alt,
+.fa-tint,
+.fa-leaf,
+.fa-cube{
+width: 40px;
+height: 40px;
+border-radius: 10px;
+}
+.cal2,
+.pro2,
+.carb2,
+.fat2,
+.fiber2,
+.sodium2{
+    font-weight: 700;
+    font-size:18px ;
+    margin-left: auto;
+}
+main .nav-link.active, .nav-link:focus, .nav-link:hover {
+    color:var(--main-color) !important;
+    text-decoration: underline; 
+     text-underline-offset: 7px;
+}
+

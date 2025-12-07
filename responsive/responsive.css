@@ -1,0 +1,65 @@
+@media screen and (max-width: 575.98px){
+h2{
+    font-size: 22px !important;
+}
+.btn_main{
+   bottom:0 !important;
+}
+#nutrition{
+padding: 0 !important;
+margin: 0 !important;
+}
+.cal,
+.protein,
+.fiber,
+.fat,
+.sodium,
+.carb{
+    margin-bottom: 20px !important;
+}
+.nutr .row{
+    gap: 0px !important;
+}
+.cal2,
+.pro2,
+.fiber2,
+.sodium2,
+.carb2,
+.fat2{
+    margin-top: 0 !important;
+margin-left: auto !important;
+}
+}
+@media screen and (max-width:767.98px) {
+  h2{
+    font-size: 22px !important;
+}
+.btn_main{
+   bottom:0 !important;
+}
+#nutrition{
+padding: 0 !important;
+margin: 0 !important;
+}
+.cal,
+.protein,
+.fiber,
+.fat,
+.sodium,
+.carb{
+    margin-bottom: 20px !important;
+}
+.nutr .row{
+    gap: 0px !important;
+}
+.cal2,
+.pro2,
+.fiber2,
+.sodium2,
+.carb2,
+.fat2{
+    margin-top: 0 !important;
+margin-left: auto !important;
+}  
+}
+    
